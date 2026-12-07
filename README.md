@@ -1,4 +1,4 @@
-﻿# 邱顯棠｜個人簡歷網站
+# 邱顯棠｜個人簡歷網站
 
 一頁式個人簡歷網站，使用原生 HTML、CSS 與 JavaScript 製作。部署目標為 GitHub Pages。
 
@@ -62,4 +62,4 @@
 
 ## Revert 練習紀錄
 
-我在這次作業中使用 `git revert` 回復某個 commit，原因是我先新增一行練習用的 README 註記來熟悉 revert，操作完成後再用 revert 撤回，保留完整歷程，也避免暫時註記留在正式說明。具體 commit 短碼會在練習完成後補上。
+我在這次作業中使用 `git revert` 回復某個 commit，原因是我先新增一行練習用的 README 註記來熟悉 revert，操作完成後再用 revert 撤回，保留完整歷程，也避免暫時註記留在正式說明。我用 `git revert a668c28` 回復該註記，產生 revert commit `8161c09`。
