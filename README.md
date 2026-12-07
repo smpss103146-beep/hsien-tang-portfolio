@@ -63,5 +63,3 @@
 ## Revert 練習紀錄
 
 我在這次作業中使用 `git revert` 回復某個 commit，原因是我先新增一行練習用的 README 註記來熟悉 revert，操作完成後再用 revert 撤回，保留完整歷程，也避免暫時註記留在正式說明。具體 commit 短碼會在練習完成後補上。
-
-暫存練習註記：這一行只用來測試 git revert，練習後移除。
