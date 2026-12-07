@@ -54,7 +54,7 @@
 - [x] B 版已合併到本機 `main`
 - [ ] GitHub 公開 repo、兩個 PR 記錄及 GitHub PR 合併
 - [ ] GitHub Pages 公開網址
-- [ ] 使用 TronClass 附件檢核表轉成 PDF 並上傳
+- [x] 已依公告規準製作替代版檢核表 DOCX 與 PDF（官方附件下載被 Chrome 封鎖；尚未上傳 TronClass）
 
 ## 學習心得（草稿，約 200 字）
 
