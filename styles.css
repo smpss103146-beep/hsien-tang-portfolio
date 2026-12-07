@@ -98,6 +98,10 @@ button { color: inherit; font: inherit; }
 .skill-icon { color: var(--coral); font-size: 20px; }
 .skill-card h3 { margin: 13px 0 5px; font-size: 15px; }
 .skill-card > p { min-height: 39px; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.8; }
+.skill-meter { margin-top: 16px; }
+.meter-label { display: flex; justify-content: space-between; gap: 8px; color: #79847b; font-family: var(--mono); font-size: 7px; }
+.meter-track { height: 4px; margin-top: 7px; overflow: hidden; border-radius: 99px; background: #e4e0d6; }
+.meter-track span { display: block; width: var(--level); height: 100%; border-radius: inherit; background: linear-gradient(90deg,var(--green),#8ba881); animation: meter-in .8s .1s both; }
 .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 15px; }
 .skill-tags span { padding: 4px 8px; border: 1px solid #d7dfd2; border-radius: 999px; background: #f0f4ec; color: #3a5a4b; font-size: 8px; line-height: 1.35; }
 
@@ -169,6 +173,7 @@ button { color: inherit; font: inherit; }
 
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes card-in { from { opacity: 0; transform: translateY(15px) rotate(0); } to { opacity: 1; transform: translateY(0) rotate(2deg); } }
+@keyframes meter-in { from { width: 0; } to { width: var(--level); } }
 @media (max-width: 900px) {
   .section-wrap, .site-header, .site-footer { width: min(calc(100% - 48px), var(--wrap)); }
   .hero { min-height: 590px; grid-template-columns: 1fr .85fr; gap: 15px; }
