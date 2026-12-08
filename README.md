@@ -22,15 +22,15 @@
 
 - **A：進度條版**（`feature/skills-bars`）：用進度條呈現技能熟悉度。因為分數應由本人自評，這個版本清楚標示數值待本人確認，保留為比較版本。
 - **B：標籤雲版**（`feature/skills-tags`，採用）：直接列出實際經歷和成果作為技能依據，不替本人猜測熟悉度。這個版本已合併到本機 `main`。
-- 推送到 GitHub 後，兩版各自建立 PR；合併 B 版 PR，A 版保留未合併或關閉。PR 描述會說明各版修改與選擇理由。
+- B 版 PR #1 已建立並合併到 GitHub `main`。A 版分支已推送，但依本人要求暫不建立 A 版 PR，因此「A/B 各自建立 PR」尚未全部完成。
 
 ## Git / GitHub 流程
 
-目前本機已有具意義的 commit、`feature/skills-bars` 與 `feature/skills-tags` 分支，並已在本機 `main` 採用標籤雲版。推送到 GitHub 後，還要建立兩個 PR、合併 B 版並保留 A 版未合併，讓 GitHub 專案留下作業要求的記錄。
+GitHub 公開 repo 已建立，兩個技能分支都已推送；B 版 PR #1 已合併到 `main`。多筆具意義的 commit 與 `git revert` 練習已推到 GitHub。A 版 PR 目前未建立，因此 A/B PR 規準尚未完全符合。
 
 ## GitHub Pages
 
-推送到 GitHub 後，在 repo 的 **Settings → Pages** 選擇 **Deploy from a branch**，來源設為 `main` 與 `/(root)`。部署完成後，確認公開網址能正常開啟，再把網址填入 TronClass 作業欄。
+GitHub Pages 已設定為 **Deploy from a branch**，來源是 `main` 與 `/(root)`。公開網址：[https://smpss103146-beep.github.io/hsien-tang-portfolio/](https://smpss103146-beep.github.io/hsien-tang-portfolio/)。
 
 ## 個人照片
 
@@ -52,8 +52,9 @@
 - [x] 技能 A/B 兩個本機功能分支
 - [x] `git revert` 練習與原因
 - [x] B 版已合併到本機 `main`
-- [ ] GitHub 公開 repo、兩個 PR 記錄及 GitHub PR 合併
-- [ ] GitHub Pages 公開網址
+- [x] GitHub 公開 repo、B 版 PR #1 與合併紀錄
+- [ ] A 版 PR 記錄（目前依本人要求暫不建立）
+- [x] GitHub Pages 公開網址
 - [x] 已依公告規準製作替代版檢核表 DOCX 與 PDF（官方附件下載被 Chrome 封鎖；尚未上傳 TronClass）
 
 ## 學習心得（草稿，約 200 字）
