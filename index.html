@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=indigo-20261210-r8" />
+    <link rel="stylesheet" href="styles.css?v=indigo-20261210-r9" />
   </head>
   <body>
     <header class="site-header">
@@ -114,13 +114,41 @@
       </section>
 
       <section class="section-wrap skills-section" id="skills">
-        <div class="section-heading heading-row"><div><p class="eyebrow">02 / 專長</p><h2>我的<span class="accent-text">專長</span></h2></div><p class="section-aside">從做過的事裡，慢慢長出自己的能力。</p></div>
-        <div class="skills-grid">
+        <div class="section-heading heading-row"><div><p class="eyebrow">02 / 專長</p><h2>我的<span class="accent-text">專長</span></h2></div><p class="section-aside">五個領域，從學習與實作慢慢累積。</p></div>
+        <div class="skills-layout">
+          <div class="skill-radar-wrap">
+            <svg class="skill-radar" viewBox="0 0 520 440" role="img" aria-labelledby="skill-radar-title skill-radar-desc">
+              <title id="skill-radar-title">五項專長領域圖</title>
+              <desc id="skill-radar-desc">以五邊形連結運動與競賽、鋼琴演奏、研究與整理、語言與戲劇、醫務管理五個專長領域。圖形呈現領域分類，不代表能力分數。</desc>
+              <g class="radar-grid">
+                <polygon points="260,218 290,240 279,273 241,273 230,240" />
+                <polygon points="260,186 321,230 298,296 222,296 199,230" />
+                <polygon points="260,154 351,220 317,319 203,319 169,220" />
+                <polygon points="260,122 382,210 336,342 184,342 138,210" />
+                <polygon points="260,90 412,200 354,380 166,380 108,200" />
+                <path d="M260 250V90 M260 250L412 200 M260 250L354 380 M260 250L166 380 M260 250L108 200" />
+              </g>
+              <polygon class="radar-shape" points="260,90 412,200 354,380 166,380 108,200" />
+              <g class="radar-points">
+                <circle cx="260" cy="90" r="7" /><circle cx="412" cy="200" r="7" /><circle cx="354" cy="380" r="7" /><circle cx="166" cy="380" r="7" /><circle cx="108" cy="200" r="7" />
+              </g>
+              <text class="radar-center" x="260" y="246" text-anchor="middle">我的專長</text>
+              <text class="radar-caption" x="260" y="266" text-anchor="middle">五個發展面向</text>
+              <text class="radar-label" x="260" y="48" text-anchor="middle">運動與競賽</text>
+              <text class="radar-label" x="445" y="187" text-anchor="start">鋼琴演奏</text>
+              <text class="radar-label" x="373" y="418" text-anchor="middle">研究與整理</text>
+              <text class="radar-label" x="147" y="418" text-anchor="middle">語言與戲劇</text>
+              <text class="radar-label" x="76" y="187" text-anchor="end">醫務管理</text>
+            </svg>
+            <p class="skill-radar-note">呈現專長領域分類，不代表能力分數</p>
+          </div>
+          <div class="skills-grid">
           <article class="skill-card"><div class="skill-top"><span class="skill-number">01</span><span class="skill-icon">✳</span></div><h3>運動與競賽</h3><p>高二參加學校籃球比賽獲得冠軍，也在 200 公尺賽事獲季軍。</p><div class="skill-tags"><span>籃球比賽</span><span>田徑</span><span>200 公尺</span></div></article>
           <article class="skill-card"><div class="skill-top"><span class="skill-number">02</span><span class="skill-icon">◈</span></div><h3>鋼琴演奏</h3><p>參與鋼琴音樂會，並取得英國皇家鋼琴檢定證書。</p><div class="skill-tags"><span>鋼琴</span><span>音樂會</span><span>英國皇家檢定</span></div></article>
           <article class="skill-card"><div class="skill-top"><span class="skill-number">03</span><span class="skill-icon">⌘</span></div><h3>研究與整理</h3><p>以防火材料為題完成高中小論文，獲得甲等。</p><div class="skill-tags"><span>防火材料</span><span>小論文</span><span>甲等</span></div></article>
           <article class="skill-card"><div class="skill-top"><span class="skill-number">04</span><span class="skill-icon">⌁</span></div><h3>語言與戲劇</h3><p>高一赴菲律賓留學一個月、參加 FLPT 日語檢定，也擔任過日文話劇導演。</p><div class="skill-tags"><span>日文話劇導演</span><span>菲律賓留學</span><span>FLPT 日語</span></div></article>
           <article class="skill-card skill-card-wide"><div class="skill-top"><span class="skill-number">05</span><span class="skill-icon">＋</span></div><h3>醫務管理</h3><p>大學期間取得醫管師證照，持續累積醫療管理相關知識。</p><div class="skill-tags"><span>醫管師證照</span><span>醫療管理</span><span>大學學習</span></div></article>
+          </div>
         </div>
       </section>
 
