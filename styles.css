@@ -17,7 +17,7 @@ a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:
 .hero{position:relative;display:grid;min-height:600px;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-top:42px;padding-bottom:68px}
 .eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 19px;color:#7d8980;font-family:var(--mono);font-size:9px;letter-spacing:.14em}
 .status-dot{width:6px;height:6px;border-radius:50%;background:var(--clay)}.eyebrow-line{width:28px;height:1px;background:#b3beb4}
-h1,h2,h3,p{margin-top:0}.hero h1{margin:0;font-size:clamp(52px,7vw,78px);font-weight:700;letter-spacing:-.075em;line-height:1.14}
+h1,h2,h3,p{margin-top:0}.hero h1{margin:0;font-size:clamp(52px,7vw,78px);font-weight:700;letter-spacing:.14em;line-height:1.14}
 .accent-text{color:var(--green)}.hero-lede{max-width:470px;margin:22px 0 0;color:#5e6861;font-size:13px;line-height:2}
 .hero-actions{display:flex;align-items:center;gap:22px;margin-top:28px}.button{display:inline-flex;min-height:42px;align-items:center;gap:16px;padding:0 15px;font-size:10px;font-weight:700;transition:background .2s ease,transform .2s ease}
 .button:hover{transform:translateY(-2px)}.button-primary{background:var(--green);color:white}.button-primary:hover{background:#294938}.text-link{font-size:10px;color:#56615a}.text-link span{margin-left:5px;color:var(--clay)}
