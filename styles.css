@@ -185,3 +185,5 @@ body{background:var(--paper);color:var(--ink)}
 @media(max-width:900px){.hero{min-height:450px}.hero-visual{min-height:290px}.portrait-card{height:260px}}
 @media(max-width:600px){.hero{padding:30px 18px 44px}.hero-visual{min-height:230px}.portrait-card{width:min(74%,215px);height:220px}.hero-note{bottom:-2px}}
 
+
+/* Keep the requested spacing after all theme overrides. */.hero h1{letter-spacing:.12em}
