@@ -150,3 +150,34 @@ body{background:var(--paper);color:var(--ink)}
 .experience-photo-has-image img{display:block;width:100%;height:210px;object-fit:cover;object-position:center 42%}
 .experience-photo-has-image small{right:10px;bottom:10px;padding:5px 7px;border-radius:6px;background:#101a47b8;color:#fff;font-size:8px}
 @media(max-width:600px){.experience-photo-has-image img{height:195px}}
+
+/* Refined experience cards: compact, consistent, and easy to scan. */
+.about-section{width:min(calc(100% - 64px),var(--wrap));margin-inline:auto;padding-inline:0}
+.experience-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.experience-card,.experience-card-study,.experience-card-wide,.experience-card-basketball{grid-column:auto;display:flex;flex-direction:column;min-width:0;border:1px solid #e1e5ee;border-radius:16px;background:#fff;box-shadow:0 6px 20px #1d29440b}
+.experience-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px #1d294418}
+.experience-gallery{width:100%;height:250px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:5px;padding:8px;margin:0;overflow:hidden}
+.experience-gallery-compact,.experience-card-basketball .experience-gallery-compact,.experience-gallery-four,.experience-gallery-duo{height:250px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:5px;padding:8px}
+.experience-gallery-five{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.experience-gallery-five .experience-image:first-child{grid-column:span 2;grid-row:span 2}
+.experience-image,.experience-image img,.experience-gallery-four .experience-image,.experience-gallery-four .experience-image img,.experience-gallery-duo .experience-image,.experience-gallery-duo .experience-image img,.experience-card-basketball .experience-image,.experience-card-basketball .experience-image img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:8px}
+.experience-image figcaption{right:6px;bottom:6px;left:6px;padding:5px 7px;border:0;border-radius:6px;background:#111827bf;font-size:10px}
+.experience-copy,.experience-study-copy{width:100%;padding:18px 20px 21px;justify-content:flex-start}
+.experience-copy h3{margin:0 0 8px;font-size:18px;line-height:1.45;letter-spacing:-.025em}
+.experience-copy>p:last-child,.experience-study-copy>p:not(.experience-meta){margin:0 0 8px;color:#626b7b;font-size:13px;line-height:1.8}
+.experience-meta{margin:0 0 8px;color:#5265a7;font-family:var(--mono);font-size:10px;letter-spacing:.035em}
+.experience-photo,.experience-photo-has-image{width:100%;height:250px;min-height:0;flex:none;overflow:hidden}
+.experience-photo-has-image img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.experience-photo-has-image small{right:12px;bottom:12px;padding:5px 8px;border-radius:5px;background:#111827bf;color:white;font-size:9px}
+.experience-visual{display:flex;align-items:center;justify-content:center}
+.experience-visual-fire{background:linear-gradient(135deg,#f5eee9,#e7d8c9 52%,#cbb49e);color:#613d32}
+.experience-visual-fire::before,.experience-visual-fire::after{display:none}
+.experience-visual-fire>span{padding:20px 34px;border:1px solid #875f4f66;border-radius:4px;background:#fff9;font-family:var(--mono);font-size:23px;font-weight:700;line-height:1.25;letter-spacing:.12em;text-align:center}
+.experience-visual-fire small,.experience-visual-track small{right:12px;bottom:12px;padding:5px 8px;border-radius:5px;background:#fff9;color:#554a42;font-size:9px}
+.experience-visual-track{background:linear-gradient(135deg,#e6efe9,#b9d1c5);color:#28483d}
+.experience-visual-track::before,.experience-visual-track::after{display:none}
+.experience-visual-track>span{display:flex;align-items:baseline;gap:5px;font-family:var(--mono);font-size:64px;font-weight:700;letter-spacing:-.08em}
+.experience-visual-track .visual-unit{font-size:25px;letter-spacing:0}
+.experience-visual-track b{margin-left:12px;padding:6px 10px;border:1px solid #28483d55;border-radius:7px;font-size:23px}
+@media(max-width:900px){.about-section{width:min(calc(100% - 44px),var(--wrap))}.experience-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.experience-gallery,.experience-gallery-compact,.experience-card-basketball .experience-gallery-compact,.experience-gallery-four,.experience-gallery-duo{height:220px}.experience-photo,.experience-photo-has-image{height:220px}}
+@media(max-width:600px){.about-section{width:calc(100% - 28px);padding-top:64px;padding-bottom:64px}.experience-grid{grid-template-columns:minmax(0,1fr);gap:16px}.experience-card,.experience-card-study,.experience-card-wide,.experience-card-basketball{grid-column:auto}.experience-gallery,.experience-gallery-compact,.experience-card-basketball .experience-gallery-compact,.experience-gallery-four,.experience-gallery-duo{height:220px;gap:5px;padding:7px}.experience-photo,.experience-photo-has-image{height:220px}.experience-copy,.experience-study-copy{padding:16px 17px 18px}.experience-copy h3{font-size:17px}.experience-copy>p:last-child,.experience-study-copy>p:not(.experience-meta){font-size:13px}.experience-visual-track>span{font-size:54px}}
