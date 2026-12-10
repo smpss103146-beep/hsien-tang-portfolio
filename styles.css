@@ -17,7 +17,7 @@ a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:
 .hero{position:relative;display:grid;min-height:600px;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-top:42px;padding-bottom:68px}
 .eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 19px;color:#7d8980;font-family:var(--mono);font-size:9px;letter-spacing:.14em}
 .status-dot{width:6px;height:6px;border-radius:50%;background:var(--clay)}.eyebrow-line{width:28px;height:1px;background:#b3beb4}
-h1,h2,h3,p{margin-top:0}.hero h1{margin:0;font-size:clamp(52px,7vw,78px);font-weight:700;letter-spacing:-.075em;line-height:1.14}
+h1,h2,h3,p{margin-top:0}.hero h1{margin:0;font-size:clamp(52px,7vw,78px);font-weight:700;letter-spacing:.14em;line-height:1.14}
 .accent-text{color:var(--green)}.hero-lede{max-width:470px;margin:22px 0 0;color:#5e6861;font-size:13px;line-height:2}
 .hero-actions{display:flex;align-items:center;gap:22px;margin-top:28px}.button{display:inline-flex;min-height:42px;align-items:center;gap:16px;padding:0 15px;font-size:10px;font-weight:700;transition:background .2s ease,transform .2s ease}
 .button:hover{transform:translateY(-2px)}.button-primary{background:var(--green);color:white}.button-primary:hover{background:#294938}.text-link{font-size:10px;color:#56615a}.text-link span{margin-left:5px;color:var(--clay)}
@@ -185,3 +185,28 @@ body{background:var(--paper);color:var(--ink)}
 @media(max-width:900px){.hero{min-height:450px}.hero-visual{min-height:290px}.portrait-card{height:260px}}
 @media(max-width:600px){.hero{padding:30px 18px 44px}.hero-visual{min-height:230px}.portrait-card{width:min(74%,215px);height:220px}.hero-note{bottom:-2px}}
 
+
+/* Keep the requested spacing after all theme overrides. */.hero h1{letter-spacing:.12em}
+
+/* Five-sided map for the five skill areas; it is categorical, not a score chart. */
+.skills-layout{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);gap:clamp(24px,4.5vw,58px);align-items:center}
+.skill-radar-wrap{min-width:0;text-align:center}
+.skill-radar{display:block;width:100%;max-width:470px;margin:0 auto;overflow:visible}
+.radar-grid polygon{fill:none;stroke:#b9c6eb;stroke-width:1}
+.radar-grid path{fill:none;stroke:#c8d2ed;stroke-width:1}
+.radar-shape{fill:#18aeb012;stroke:#536be0;stroke-width:2.5}
+.radar-points circle{fill:#18aeb0;stroke:#fff;stroke-width:3}
+.radar-center{fill:#273b94;font-family:var(--sans);font-size:19px;font-weight:800}
+.radar-caption{fill:#7682a2;font-family:var(--sans);font-size:11px}
+.radar-label{fill:#273b94;font-family:var(--sans);font-size:14px;font-weight:700}
+.skill-radar-note{margin:0;color:#78819a;font-size:10px;letter-spacing:.02em}
+.skills-layout .skills-grid{grid-template-columns:minmax(0,1fr);gap:9px;border:0}
+.skills-layout .skill-card{min-height:0;padding:13px 15px;border:1px solid #ffffff;border-radius:15px;background:#ffffffcf;box-shadow:0 7px 19px #334b8610}
+.skills-layout .skill-card:hover{transform:translateY(-2px);background:#fff;box-shadow:0 12px 24px #334b8618}
+.skills-layout .skill-top{display:none}
+.skills-layout .skill-card h3{margin:0 0 5px;font-size:14px}
+.skills-layout .skill-card>p{min-height:0;font-size:10px}
+.skills-layout .skill-tags{margin-top:8px}
+.skills-layout .skill-tags span{font-size:8px}
+@media(max-width:850px){.skills-layout{grid-template-columns:minmax(0,1fr);gap:24px}.skill-radar{max-width:400px}.skills-layout .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.skills-layout{gap:18px}.skill-radar{max-width:370px}.radar-label{font-size:15px}.skills-layout .skills-grid{grid-template-columns:minmax(0,1fr);gap:8px}.skills-layout .skill-card{padding:13px 14px}}
